@@ -1,24 +1,28 @@
-Career Progression Analyzer
+**Career Progression Analyzer**
+
 A Streamlit-based decision-support workspace designed to help HR leaders, people analysts, and managers make objective, data-backed promotion and talent retention decisions.
 
 The platform analyzes workforce patterns to detect career stagnation, identify high-potential employees due for advancement, and uncover root causes behind promotion delays.
 
-🌟 Key Features
-Promotion Gap Scoring: Calculates stagnation risks by evaluating time since last promotion, tenure in current role, company tenure, and recent training frequency.
+**🌟 Key Features**
 
-Retention Opportunity Index: Identifies high-performing employees who need immediate career progression reviews or targeted development plans to prevent attrition.
+**Promotion Gap Scoring**: Calculates stagnation risks by evaluating time since last promotion, tenure in current role, company tenure, and recent training frequency.
 
-Root Cause & Factor Analysis: Correlates promotion gaps with manager continuity, department trends, and skill development to explain why stagnation is happening.
+**Retention Opportunity Index:** Identifies high-performing employees who need immediate career progression reviews or targeted development plans to prevent attrition.
 
-Dynamic Column Mapping: Flexible schema mapper that automatically matches uploaded CSV/Excel fields to required analytical variables.
+**Root Cause & Factor Analysis**: Correlates promotion gaps with manager continuity, department trends, and skill development to explain why stagnation is happening.
 
-Interactive Filtering & Exploration: Drill down into metrics by department, job role, career stage, and custom threshold settings.
+**Dynamic Column Mapping**: Flexible schema mapper that automatically matches uploaded CSV/Excel fields to required analytical variables.
 
-Data Export & Insights: View role-by-role breakdowns, manager impact charts, and export processed recommendations for HR review meetings.
+**Interactive Filtering & Exploration:** Drill down into metrics by department, job role, career stage, and custom threshold settings.
 
-🛠️ Tech Stack
-Frontend & UI: Streamlit
+**Data Export & Insights**: View role-by-role breakdowns, manager impact charts, and export processed recommendations for HR review meetings.
 
-Data Processing & Analytics: Python, Pandas, NumPy
 
-Visualization: Plotly / Altair / Matplotlib
+**🛠️ Tech Stack**
+
+**Frontend & UI:** Streamlit
+
+**Data Processing & Analytics**: Python, Pandas, NumPy
+
+**Visualization:** Plotly / Altair / Matplotlib
