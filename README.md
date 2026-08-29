@@ -1,53 +1,24 @@
-# Career Progression Analyzer
+Career Progression Analyzer
+A Streamlit-based decision-support workspace designed to help HR leaders, people analysts, and managers make objective, data-backed promotion and talent retention decisions.
 
-A Streamlit dashboard for analyzing promotion gaps, career stagnation, development needs, and retention opportunities from workforce data.
+The platform analyzes workforce patterns to detect career stagnation, identify high-potential employees due for advancement, and uncover root causes behind promotion delays.
 
-## Run locally
+🌟 Key Features
+Promotion Gap Scoring: Calculates stagnation risks by evaluating time since last promotion, tenure in current role, company tenure, and recent training frequency.
 
-### Windows
+Retention Opportunity Index: Identifies high-performing employees who need immediate career progression reviews or targeted development plans to prevent attrition.
 
-Install Python 3.11 or newer, then open PowerShell in this folder:
+Root Cause & Factor Analysis: Correlates promotion gaps with manager continuity, department trends, and skill development to explain why stagnation is happening.
 
-```powershell
-py -3.11 -m venv .venv
-.venv\Scripts\activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-streamlit run main.py
-```
+Dynamic Column Mapping: Flexible schema mapper that automatically matches uploaded CSV/Excel fields to required analytical variables.
 
-### macOS or Linux
+Interactive Filtering & Exploration: Drill down into metrics by department, job role, career stage, and custom threshold settings.
 
-Install Python 3.11 or newer, then open Terminal in this folder:
+Data Export & Insights: View role-by-role breakdowns, manager impact charts, and export processed recommendations for HR review meetings.
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-streamlit run main.py
-```
+🛠️ Tech Stack
+Frontend & UI: Streamlit
 
-Streamlit will open the app at `http://localhost:8501`.
+Data Processing & Analytics: Python, Pandas, NumPy
 
-## Using the app
-
-1. Upload a CSV, TSV, XLSX, XLS, XLSM, or ODS workforce file.
-2. Select a worksheet if the file has multiple sheets.
-3. Confirm or change the automatically detected column mappings.
-4. Review the live career clusters, promotion-gap scores, and recommended actions.
-5. Use the filters and thresholds to focus the review.
-6. Download the filtered results as CSV or Excel.
-
-The minimum fields are:
-
-- Years at company
-- Years in current role
-- Years since last promotion
-- Training times last year
-
-Department, role, performance rating, attrition, total working years, and manager tenure improve the recommendations but are optional.
-
-## Important note
-
-This application is decision support, not an automatic employment decision. Review recommendations with employee context, manager input, company policy, and applicable employment regulations.
+Visualization: Plotly / Altair / Matplotlib
